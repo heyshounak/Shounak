@@ -2,7 +2,7 @@
 title: "My Jekyll Blog"
 description: "A minimal Jekyll blog"
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://heyshounak.io" # the base hostname & protocol for your site
+url: "https://heyshounak.com" # the base hostname & protocol for your site
 
 # Build settings
 markdown: kramdown
